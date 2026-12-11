@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>THE RELIC</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background-color: #070019;
+        }
+        html{
+            scroll-behavior: smooth;
+            scroll-padding-top: 110px;
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            background-color: #070019;
+            position: fixed;
+            width: 100vw;
+            top: 0px;
+        }
+        #nav-hr{
+            position: sticky;
+            top: 110px;
+        }
+        .logo{
+            text-decoration: none;
+            color:bisque;
+        }
+        .title{
+                position: absolute;
+                padding-top: 27px;
+                font-family: Zapfino;
+                font-size: 25px;
+                font-weight: 100;
+                transform: skew(10deg);
+            }
+        .logo-img{
+            background-color: #070019;
+            padding-left: 10px;
+            height: 110px;
+            width: 110px;
+        }
+
+        .navbar-nav{
+            padding-top: 50px;
+
+        }
+        .nav-items{
+            list-style-type: none;
+            display: inline;
+            padding-right: 50px;
+        }
+        .nav-links{
+            text-decoration: none;
+            color:bisque;
+            font-family: Copperplate;
+            font-size: 25px;
+        }
+        .hero>img{
+            width: 100%;
+            height: 722px;
+            background-color: black;
+            margin-top: 110px;
+        }
+
+        .bs-title{
+            margin-left: 650px;
+            color: bisque;
+            padding: 35px;
+        }
+
+        .menu{
+            display: grid;
+            grid-template-columns: repeat(3,1fr); 
+            grid-template-rows: repeat(2,1fr);
+            gap: 120px;
+            padding-left: 80px;
+            padding-bottom: 150px;
+        }
+
+        .cards{
+            color: #070019;
+            width: 300px;
+            border: 1px solid lightgray;
+            padding: 15px;
+            border-radius: 15px;
+            background-color: bisque;
+        }
+        .card-header{
+            text-align: center;
+        }
+        .card-img{
+            padding: 10px;
+            width: 200px;
+        }
+        .card-content{
+            padding: 10px;
+            text-align: center;
+
+            h4{
+                font-family: Arial, Helvetica, sans-serif;
+                padding: 10px;
+            }
+            p{
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+            }
+        }
+
+        .card-footer{
+            text-align: center;
+            padding: 10px;
+            button{
+                background-color: #070019;
+                border: 2px solid #070019;
+                color: bisque;
+                padding: 10px;
+                border-radius: 12px;
+                font-family:Verdana, Geneva, Tahoma, sans-serif;
+                font-size: 14px;
+            }
+        }
+
+        .gallery{
+            color: #070019;
+            background-color: bisque;
+            padding-top: 10px;
+            border-radius: 40px;
+            height: 722px;
+        }
+
+        .gallery-header{
+            padding: 20px;
+            text-align: center;
+            h1{
+            }
+            p{
+                text-align: justify;
+                font-size: 20px;
+                padding: 30px;
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            }
+        }
+        
+        .gallery-content{
+            display: flex;
+            justify-content: space-evenly;
+        }
+        .gallery-img{
+            width: 250px;
+            border-radius: 25px;
+        }
+
+        .about-title{
+            text-align: center;
+            color: bisque;
+            padding-top: 25px;
+        }
+        .about{
+            display: flex;
+            background-color: #070019;
+            color: bisque;
+            height: 670px;
+        }
+        .about-img{
+            width: 42vw;
+            padding-left: 80px;
+            padding-top: 110px;
+        }
+        .owner-img{
+            width: 550px;
+            border-radius: 30px;
+        }
+        .about-info{
+            width: 680px;
+            height: 400px;
+            color: bisque;
+            padding-top: 130px;
+            text-align: justify;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-size: 15px;
+        }
+
+        .contact{
+            color: #070019;
+            background-color: bisque;
+            padding: 30px;
+            height: 200px;
+            h2{
+                text-align: center;
+                font-family: Baskerville;
+                font-size: 25px;
+            }
+            p{
+               display: flex;
+               justify-content: center;
+            }
+        }
+
+        
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="" class="logo">
+            <img src="img.png" class="logo-img">
+            <span class="title">The Relic</span>
+        </a>
+        <ul class="navbar-nav">
+            <li class="nav-items"><a class="nav-links" href="#hm">Home</a></li>
+            <li class="nav-items"><a class="nav-links" href="#hero-hr">Best Sellers</a></li>
+            <li class="nav-items"><a class="nav-links" href="#galleryy">Gallery</a></li>
+            <li class="nav-items"><a class="nav-links" href="#aboutt">About</a></li>
+            <li class="nav-items"><a class="nav-links" href="#contactt">Contact</a></li>
+        </ul>
+    </nav>
+    <hr id="nav-hr">
+    <div  id="hm" class="hero">
+        <img src="bg.jpg">
+    </div>
+    <hr id="hero-hr">
+
+    <section id="bestsellers">  
+        <h1 class="bs-title">Best Sellers</h1>
+        <div class="menu">
+            <div class="cards">
+                <div class="card-header">
+                    <img class="card-img" src="jonny.png" alt="">
+                    <h2>Blue Label</h2>
+                </div>
+                <div class="card-content">
+                    <h4>Price - ₹23,855</h4>
+                    <p><i>A legacy in every drop.</i></p>
+                </div>
+                <div class="card-footer">
+                    <button>Sip Royalty<i class="fa-solid fa-wine-glass"></i></button>
+                </div>
+            </div>
+
+
+            <div class="cards">
+                <div class="card-header">
+                    <img class="card-img" src="glenfiddich.png" alt="">
+                    <h2>Glenfiddich</h2>
+                </div>
+                <div class="card-content">
+                    <h4>Price - ₹32,000 </h4>
+                    <p><i>A legacy aged to perfection.</i></p>
+                </div>
+                <div class="card-footer">
+                    <button>Sip Royalty<i class="fa-solid fa-wine-glass"></i></button>
+                </div>
+            </div>
+
+
+            <div class="cards">
+                <div class="card-header">
+                    <img class="card-img" src="macallan.png" alt="">
+                    <h2>The Macallan 18</h2>
+                </div>
+                <div class="card-content">
+                    <h4>Price - ₹71,400 </h4>
+                    <p><i>Aged with grace and class.</i></p>
+                </div>
+                <div class="card-footer">
+                    <button>Sip Royalty<i class="fa-solid fa-wine-glass"></i></button>
+                </div>
+            </div>
+
+
+            <div class="cards">
+                <div class="card-header">
+                    <img class="card-img" src="opus.png" alt="">
+                    <h2>Opus One</h2>
+                </div>
+                <div class="card-content">
+                    <h4>Price - ₹85,000 </h4>
+                    <p><i>Elegance in every drop.</i></p>
+                </div>
+                <div class="card-footer">
+                    <button>Sip Royalty<i class="fa-solid fa-wine-glass"></i></button>
+                </div>
+            </div>
+
+
+            <div class="cards">
+                <div class="card-header">
+                    <img class="card-img" src="gin.png" alt="">
+                    <h2>Bombay Sapphire</h2>
+                </div>
+                <div class="card-content">
+                    <h4>Price - ₹18,370 </h4>
+                    <p><i>A touch of royal charm.</i></p>
+                </div>
+                <div class="card-footer">
+                    <button>Sip Royalty<i class="fa-solid fa-wine-glass"></i></button>
+                </div>
+            </div>
+
+
+            <div class="cards">
+                <div class="card-header">
+                    <img class="card-img" src="penfolds.png" alt="">
+                    <h2>Penfolds Grange</h2>
+                </div>
+                <div class="card-content">
+                    <h4>Price - ₹95,000 </h4>
+                    <p><i>A true work of art.</i></p>
+                </div>
+                <div class="card-footer">
+                    <button>Sip Royalty<i class="fa-solid fa-wine-glass"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="gallery" id="galleryy">
+        <div class="gallery-header">
+            <h1>Gallery:</h1>
+            <p>Explore our gallery featuring an exceptional selection of vintage wines, aged whiskies, botanical gins, premium vodkas, rich rums, and distinguished cognacs. Discover bottles from renowned distilleries and celebrated vineyards across the globe. Our collection showcases rare editions, distinctive bottle designs, remarkable vintages, and timeless classics. From deep amber whiskies and elegant red wines to crystal-clear spirits, each category offers its own distinctive character. Browse through our collection to discover the origins, ageing periods, flavour profiles, and unique characteristics of each bottle. A visual journey through some of the world's most remarkable spirits, beautifully presented in one place.</p>
+        </div>
+        <div class="gallery-content">
+            <img src="wine1.png" class="gallery-img">
+            <img src="wine2.png" class="gallery-img">
+            <img src="wine3.png" class="gallery-img">
+            <img src="wine4.png" class="gallery-img">
+        </div>
+    </div>
+    <h1 class="about-title"  id="aboutt">About:</h1>
+
+    <div class="about">
+        <div class="about-img">
+            <img class="owner-img" src="owner.png" alt="">
+        </div>
+        <div class="about-info">
+            <h2>Edward Relick</h2>
+            <br>
+            <p>Established: 1980</p><br>
+            <p>At THE RELIC, we bring together an extraordinary collection of rare wines, aged whiskies, refined gins, premium rums, and exceptional spirits from across the world. Our collection reflects a timeless blend of heritage, craftsmanship, and sophistication. Every bottle is carefully selected for its distinctive character, rich history, and exceptional quality. From centuries-old traditions to exclusive limited editions, we celebrate the artistry behind the world's finest spirits. Each bottle carries a unique story of its origin, craftsmanship, and journey through time. Our gallery is more than a collection; it is a tribute to elegance, rarity, and tradition. We embrace the beauty of vintage treasures and the charm of timeless classics. Discover remarkable flavours, extraordinary heritage, and the finest expressions of craftsmanship. At THE RELIC, every bottle is a masterpiece, every collection holds a legacy, and every relic has a story to tell.</p>
+        </div>
+    </div>
+
+    <footer id="contactt">
+        <div class="contact">
+            <h2>Enjoy the Spirit, Respect the Limits<i class="fa-solid fa-wine-glass"></i></h2>
+            <br>
+            <p>
+                &copy; All credits and copyrights reserved to THE RELIC.
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
+
+

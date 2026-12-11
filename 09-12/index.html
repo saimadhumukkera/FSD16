@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .a{
+            border: 1px solid black;
+            border-radius: 0px;
+            height: 100px;
+            width: 100px;
+            animation-name: aa;
+            animation-duration: 2s;
+            animation-iteration-count: 5;
+        }
+        @keyframes aa{
+            0%{background-color: orange;
+                margin-left: 50px;
+                margin-top: 50px;
+                
+            }
+            25%{background-color:orange;
+                margin-left: 500px;
+                margin-top: 50px;
+                transform: rotate(90deg);
+            }
+            50%{background-color: green;
+                margin-left: 500px;
+                margin-top: 500px;
+                transform: rotate(180deg);
+            }
+            75%{background-color: green;
+                margin-left: 50px;
+                margin-top: 500px;
+                transform: rotate(270deg);
+            }
+            100%{background-color: orange;
+                margin-left: 50px;
+                margin-top: 50px;
+                transform: rotate(360deg);
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="a"><h1>.</h1></div>    
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            width: 1000px;
+            height: 700px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 2fr 2fr 1fr;
+            margin-left: 100px;
+
+        }
+        .container>div{
+            height: 100px;
+            width: 100px;
+            border: 1px solid black;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="a"><h1>1</h1></div>
+        <div class="b"><h1>2</h1></div>
+        <div class="c"><h1>3</h1></div>
+        <div class="d"><h1>4</h1></div>
+        <div class="e"><h1>5</h1></div>
+        <div class="f"><h1>6</h1></div>
+        <div class="g"><h1>7</h1></div>
+        <div class="h"><h1>8</h1></div>
+    </div>
+</body>
+</html>
+
+-->

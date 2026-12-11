@@ -1,0 +1,25 @@
+h1{
+    text-align: center;
+}
+
+h3{
+    text-align: left;
+    font-weight: 900;
+}
+
+a{
+    text-decoration: none;
+    font-weight: 900;
+}
+
+div{
+    text-align: center;
+}
+
+th{
+    font-weight:900;
+}
+
+table{
+    border-spacing: 10px; 
+}

@@ -1,0 +1,40 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.box1{
+    height: 91.4vh;
+    width: 55.4vw;
+    background-color: black;
+
+}
+.logbox{
+    width: 45vw;
+    height: 91.4vh;
+    margin-left: 55.4vw;
+    margin-top: -91.4vh;
+    background-color: lightgray;
+}
+
+
+.image{
+    height: 91.4vh;
+    width: 55.4vw;
+    opacity: 0.5;
+
+}
+
+.logo
+{
+    height: 40px;
+    width: 40px;
+    margin-top: 17.5%;
+    margin-left: 47%;
+}
+
+p{
+    margin-left: 30vw;
+    color: grey;
+}

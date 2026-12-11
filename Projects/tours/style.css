@@ -1,0 +1,172 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.navbar{
+    background-color: #004643; 
+    color: #F0EDE5;
+    text-align: center;
+
+}
+
+.nav-items{
+    color: #F0EDE5;
+    text-decoration: none;
+    padding: 10px;
+    
+}
+
+
+.dropdown-links{
+    list-style-type: none;
+    padding: 2px;
+
+}
+
+.dropdown-menu{
+        display: none;
+        position: absolute;
+        z-index: 10;
+        left: 570px;
+        background-color: #004643;
+    }
+
+
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+
+.dropdown-items{
+    color: #F0EDE5;
+    padding: 10px;
+    font-size: 17px;
+    text-decoration: none;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.titles{
+    padding: 20px;
+    background-color: #F0EDE5;
+}
+
+
+.container{
+    background-color: #F0EDE5;
+
+}
+
+.about{
+    background-color: #004643b1;   
+    padding: 20px;
+}
+
+
+@media only screen and (min-width:900px) {
+    .container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    }
+
+    .logo{
+    padding: 30px;
+    text-align: left;
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+    .navbar-nav{
+        padding: 20px;
+        margin-top: -80px;
+        font-size: 23px;
+    }
+    
+    .nav-links{
+        list-style-type: none;
+        padding: 20px;
+        display: inline;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    .card{
+        width: 300px;
+        border: 1px solid lightgrey;
+        padding: 20px;
+    }
+    .images{
+    height: 250px;
+    width: 300px;
+    } 
+    
+    button{
+        border: none;
+        color: white;
+        background-color: cadetblue;
+        border-radius: 5px;
+        padding: 10px;
+        margin-left: 55px;
+    }
+
+    .home-img{
+        width: 100%;
+    }
+    
+}
+
+
+
+@media only screen and (max-width:900px) {
+    .container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 10px;
+    }
+
+    .logo{
+    padding: 10px;
+    text-align: left;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    .navbar-nav{
+        padding: 20px;
+        margin-top: -50px;
+        font-size: 15px;
+    
+    }
+    
+    .nav-links{
+        list-style-type: none;
+        padding: 5px;
+        display: block;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    .card{
+        width: 300px;
+        border: 1px solid lightgrey;
+        padding: 20px;
+        margin-top: 20px;
+    }
+    .images{
+    height: 250px;
+    width: 300px;
+    } 
+
+    .home-img{
+        width: 100%;
+    }
+    
+    button{
+        border: none;
+        color: white;
+        background-color: cadetblue;
+        border-radius: 5px;
+        padding: 10px;
+        margin-left: 100px;
+    }
+}
