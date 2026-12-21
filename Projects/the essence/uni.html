@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.9/css/bootstrap.min.css" integrity="sha512-ZuV2yPmu5OcwTgfUHURSM2QYEMPA9UIPpMr/U9gJEdRB+1VcCJaUc/GJrO9WwZVNR3JB7mgzkRtRwor+BcaPAA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.9/js/bootstrap.bundle.min.js" integrity="sha512-e+7khtwPXnlvjbSjbxVllU8uzgqxAQhYZ1II5AyKC8G/IGlMsYo+YaUUea4Dnfv6adjq7+dOMPXFKOPTPfHJAQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <title>uni</title>
+</head>
+<body id="him-body">
+    <nav id="navbarr" class="navbar navbar-expand-md p-2 pt-3 pb-1 fixed-top">
+        <div class="container-fluid">
+            <a href="index.html" class="navbar-brand">
+                <h1 class="brand mt-1">The Essence</h1>
+            </a>
+            <button class="navbar-toggler bg-secondary" data-bs-toggle="collapse" data-bs-target="#mynav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mynav">
+                <ul class="navbar-nav fs-5 ms-md-auto">
+                    <li class="nav-item me-2">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item dropdown me-2">
+                        <a href="" class="nav-link dropdown-toggle" data-bs-toggle="collapse" data-bs-target="#category">Category</a>
+                        <ul class=" col-2 dropdown-menu collapse bg-dark" id="category">
+                            <li><a href="forhim.html" class="dropdown-item text-white">For Him</a></li>
+                            <li><a href="forher.html" class="dropdown-item text-white">For Her</a></li>
+                            <li><a href="uni.html" class="dropdown-item text-white">Unisex</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item me-2">
+                        <a href="index.html#gallery" class="nav-link">Gallery</a>
+                    </li>
+                    <li class="nav-item me-2">
+                        <a href="#footer" class="nav-link">About</a>
+                    </li>
+
+                    <li class="me-2">
+                        <button id="login-btn" class="btn text-black" data-bs-toggle="modal" data-bs-target="#loginmodal">Login</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="row p-5 m-1"></div>
+    <div id="him-hero" class="container-fluid rounded-5">
+        <div class="row text-center">
+            <h2 class="mt-4">UNISEX</h2>
+        </div>
+        <div class="row justify-content-around p-4">
+            <div class="col-12 col-md-3 mt-1">
+                <div id="cardd" class="card border-1 border-dark">
+                    <div class="card-header">
+                        <button class="btn" data-bs-toggle="modal" data-bs-target="#himmodal1">
+                            <img class="card-img rounded-4" src="images/uni1.png" alt="">
+                        </button>
+                    </div>
+                    <div class="card-body text-center">
+                        <h2 class="card-title">Calvin Klein</h2>
+                        <p class="text-muted m-0">₹5,499</p>
+                    </div>
+                    <div class="card-footer text-center">
+                        <button class="btn btn-dark">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-3 mt-1">
+                <div id="cardd" class="card border-1 border-dark">
+                    <div class="card-header">
+                        <button class="btn" data-bs-toggle="modal" data-bs-target="#himmodal2">
+                            <img class="card-img rounded-4" src="images/uni2.png" alt="">
+                        </button>
+                    </div>
+                    <div class="card-body text-center">
+                        <h2 class="card-title">Maison Margiela</h2>
+                        <p class="text-muted m-0">₹12,499</p>
+                    </div>
+                    <div class="card-footer text-center">
+                        <button class="btn btn-dark">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-3 mt-1">
+                <div id="cardd" class="card border-1 border-dark">
+                    <div class="card-header">
+                        <button class="btn" data-bs-toggle="modal" data-bs-target="#himmodal3">
+                            <img class="card-img rounded-4" src="images/uni3.png" alt="">
+                        </button>
+                    </div>
+                    <div class="card-body text-center">
+                        <h2 class="card-title">Tom Ford</h2>
+                        <p class="text-muted m-0">₹13,499</p>
+                    </div>
+                    <div class="card-footer text-center">
+                        <button class="btn btn-dark">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-around p-5">
+            <div class="col-12 col-md-3 mt-1">
+                <div id="cardd" class="card border-1 border-dark">
+                    <div class="card-header">
+                        <button class="btn" data-bs-toggle="modal" data-bs-target="#himmodal4">
+                            <img class="card-img rounded-4" src="images/uni4.png" alt="">
+                        </button>
+                    </div>
+                    <div class="card-body text-center">
+                        <h2 class="card-title">Armani Acqua</h2>
+                        <p class="text-muted m-0">₹12,999</p>
+                    </div>
+                    <div class="card-footer text-center">
+                        <button class="btn btn-dark">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-3 mt-1">
+                <div id="cardd" class="card border-1 border-dark">
+                    <div class="card-header">
+                        <button class="btn" data-bs-toggle="modal" data-bs-target="#himmodal5">
+                            <img class="card-img rounded-4" src="images/uni5.png" alt="">
+                        </button>
+                    </div>
+                    <div class="card-body text-center">
+                        <h2 class="card-title">Mancera Cedrat</h2>
+                        <p class="text-muted m-0">₹10,499</p>
+                    </div>
+                    <div class="card-footer text-center">
+                        <button class="btn btn-dark">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-3 mt-1">
+                <div id="cardd" class="card border-1 border-dark">
+                    <div class="card-header">
+                        <button class="btn" data-bs-toggle="modal" data-bs-target="#himmodal6">
+                            <img class="card-img rounded-4" src="images/uni6.png" alt="">
+                        </button>
+                    </div>
+                    <div class="card-body text-center">
+                        <h2 class="card-title">Montale Intense</h2>
+                        <p class="text-muted m-0">₹10,499</p>
+                    </div>
+                    <div class="card-footer text-center">
+                        <button class="btn btn-dark">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+
+      <!----------------   modal1 ----------------------------------->
+        <div class="modal fade" id="himmodal1">
+            <div class="modal-dialog modal-dialog-centered modal-lg" id="him-dialog">
+                <div class="modal-content" id="him-modal">
+                    <div class="modal-header">
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12 col-md-6 p-4">
+                                    <img src="images/uni1.png" alt="" class="img-fluid rounded-3">
+                                </div>
+    
+                             <!------------    accordion  -------------->
+                                <div class="col-12 col-md-6 p-4">
+                                    <div class="accordion" id="mainacc">
+                                        <h3 class="fw-bold">Calvin Klein</h3>
+                                        <p class="text-muted ">₹5,499</p>
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#first">Product Description</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="first" data-bs-parent="#mainacc">
+                                                <div class="accordion-body">
+                                                    <p>Inspired by the Greek god of love, Calvin Klein is a luxurious masculine fragrance that combines refreshing citrus, warm vanilla and rich woody aromas. Designed for men who embrace confidence, passion and elegance.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+    
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#second">Product Details</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="second" data-bs-parent="#mainacc">
+                                                <div class="accordion-body">
+                                                    <p>Brand: Versace <br>Gender: Men <br>Fragrance Type: Eau de Toilette (EDT) <br>Volume: 100 ml <br> Fragrance Family: Fresh, woody and amber.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+    
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#third">Fragrance Notes</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="third" data-bs-parent="#mainacc">
+                                                <div class="accordion-body">
+                                                    <p>Top Notes: Mint, green apple and lemon. <br>Heart Notes: Tonka bean, ambroxan and geranium. <br>Base Notes: Vanilla, cedarwood, vetiver and oakmoss.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="text-center p-3">
+                                            <button class="btn btn-dark">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+    
+    
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> 
+
+        <!--------- modal2 ---------->
+        <div class="modal fade" id="himmodal2">
+            <div class="modal-dialog modal-dialog-centered modal-lg" id="him-dialog">
+                <div class="modal-content" id="him-modal">
+                    <div class="modal-header">
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12 col-md-6 p-4">
+                                    <img src="images/uni2.png" alt="" class="img-fluid rounded-3">
+                                </div>
+    
+                             <!------------    accordion  -------------->
+                                <div class="col-12 col-md-6 p-4">
+                                    <div class="accordion" id="mainacc2">
+                                        <h3 class="fw-bold">Maison Margiela</h3>
+                                        <p class="text-muted">₹12,499</p>
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#first">Product Description</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="first" data-bs-parent="#mainacc2">
+                                                <div class="accordion-body">
+                                                    <p>Inspired by wild landscapes and open skies, Maison Margiela is a powerful masculine fragrance that combines fresh citrus, spicy aromas and warm vanilla. Designed for men who embrace freedom, strength and confidence.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+    
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#second">Product Details</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="second" data-bs-parent="#mainacc2">
+                                                <div class="accordion-body">
+                                                    <p>Brand: Dior <br>Gender: Men <br>Fragrance Type: Eau de Parfum (EDP) <br>Volume: 100 ml <br>Fragrance Family: Fresh, spicy and amber.</p>       
+                                                </div>
+                                            </div>
+                                        </div>
+    
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#third">Fragrance Notes</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="third" data-bs-parent="#mainacc2">
+                                                <div class="accordion-body">
+                                                    <p>Top Notes: Bergamot. <br>Heart Notes: Lavender, Sichuan pepper, nutmeg and star anise. <br>Base Notes: Ambroxan and vanilla.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="text-center p-3">
+                                            <button class="btn btn-dark">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+    
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> 
+
+        <!--------- modal 3 ---------->
+        <div class="modal fade" id="himmodal3">
+            <div class="modal-dialog modal-dialog-centered modal-lg" id="him-dialog">
+                <div class="modal-content" id="him-modal">
+                    <div class="modal-header">
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12 col-md-6 p-4">
+                                    <img src="images/uni3.png" alt="" class="img-fluid rounded-3">
+                                </div>
+    
+                             <!------------    accordion  -------------->
+                                <div class="col-12 col-md-6 p-4">
+                                    <div class="accordion" id="mainacc3">
+                                        <h3 class="fw-bold">Tom Ford</h3>
+                                        <p class="text-muted">₹13,499</p>
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#first">Product Description</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="first" data-bs-parent="#mainacc3">
+                                                <div class="accordion-body">
+                                                    <p>Tom Ford is a sophisticated masculine fragrance that blends refreshing citrus with rich woody and aromatic notes. Designed for the modern man who values independence, timeless elegance and refined confidence.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+    
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#second">Product Details</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="second" data-bs-parent="#mainacc3">
+                                                <div class="accordion-body">
+                                                    <p>Brand: Chanel <br>Gender: Men <br>Fragrance Type: Eau de Parfum (EDP) <br>Volume: 100 ml <br>Fragrance Family: Woody and aromatic.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+    
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#third">Fragrance Notes</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="third" data-bs-parent="#mainacc3">
+                                                <div class="accordion-body">
+                                                    <p>Top Notes: Grapefruit, lemon, mint and pink pepper. <br>Heart Notes: Ginger, jasmine and nutmeg. <br>Base Notes: Sandalwood, cedarwood, incense and amber.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="text-center p-3">
+                                            <button class="btn btn-dark">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+    
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> 
+
+        <!--------- modal 4 ---------->
+        <div class="modal fade" id="himmodal4">
+            <div class="modal-dialog modal-dialog-centered modal-lg" id="him-dialog">
+                <div class="modal-content" id="him-modal">
+                    <div class="modal-header">
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12 col-md-6 p-4">
+                                    <img src="images/uni4.png" alt="" class="img-fluid rounded-3">
+                                </div>
+    
+                             <!------------    accordion  -------------->
+                                <div class="col-12 col-md-6 p-4">
+                                    <div class="accordion" id="mainacc4">
+                                        <h3 class="fw-bold">Jo Malone Wood</h3>
+                                        <p class="text-muted">₹12,999</p>
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#first">Product Description</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="first" data-bs-parent="#mainacc4">
+                                                <div class="accordion-body">
+                                                    <p>Inspired by the mysterious depths of the ocean, Acqua di Giò Profondo combines refreshing marine notes with aromatic herbs and rich woody accords. Designed for men who appreciate adventure, freedom and natural elegance.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+    
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#second">Product Details</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="second" data-bs-parent="#mainacc4">
+                                                <div class="accordion-body">
+                                                    <p>Brand: Giorgio Armani <br>Gender: Men <br>Fragrance Type: Eau de Parfum (EDP) <br>Volume: 100 ml <br>Fragrance Family: Aquatic and aromatic.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+    
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#third">Fragrance Notes</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="third" data-bs-parent="#mainacc4">
+                                                <div class="accordion-body">
+                                                    <p>Top Notes: Marine notes, bergamot and green mandarin. <br>Heart Notes: Rosemary, lavender, cypress and mastic. <br>Base Notes: Mineral notes, musk, patchouli and amber.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="text-center p-3">
+                                            <button class="btn btn-dark">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+    
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> 
+
+        <!--------- modal 5 ---------->
+        <div class="modal fade" id="himmodal5">
+            <div class="modal-dialog modal-dialog-centered modal-lg" id="him-dialog">
+                <div class="modal-content" id="him-modal">
+                    <div class="modal-header">
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12 col-md-6 p-4">
+                                    <img src="images/uni5.png" alt="" class="img-fluid rounded-3">
+                                </div>
+    
+                             <!------------    accordion  -------------->
+                                <div class="col-12 col-md-6 p-4">
+                                    <div class="accordion" id="mainacc5">
+                                        <h3 class="fw-bold">Mancera Cedrat</h3>
+                                        <p class="text-muted">₹10,499</p>
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#first">Product Description</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="first" data-bs-parent="#mainacc5">
+                                                <div class="accordion-body">
+                                                    <p>Mancera Cedrat is a refined masculine fragrance that combines fresh fruity notes with warm spices and elegant woody aromas. Designed for ambitious men who embrace success, determination and modern sophistication.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+    
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#second">Product Details</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="second" data-bs-parent="#mainacc5">
+                                                <div class="accordion-body">
+                                                    <p>Brand: Hugo Boss <br>Gender: Men <br>Fragrance Type: Eau de Parfum (EDP) <br>Volume: 100 ml <br>Fragrance Family: Woody and spicy.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+    
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#third">Fragrance Notes</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="third" data-bs-parent="#mainacc5">
+                                                <div class="accordion-body">
+                                                       <p>Top Notes: Apple, black pepper and bergamot. <br>Heart Notes: Cinnamon, cardamom and chestnut. <br>Base Notes: Vetiver and musk.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="text-center p-3">
+                                            <button class="btn btn-dark">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+    
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> 
+
+        <!--------- modal 6 ---------->
+        <div class="modal fade" id="himmodal6">
+            <div class="modal-dialog modal-dialog-centered modal-lg" id="him-dialog">
+                <div class="modal-content" id="him-modal">
+                    <div class="modal-header">
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12 col-md-6 p-4">
+                                    <img src="images/uni6.png" alt="" class="img-fluid rounded-3">
+                                </div>
+    
+                             <!------------    accordion  -------------->
+                                <div class="col-12 col-md-6 p-4">
+                                    <div class="accordion" id="mainacc6">
+                                        <h3 class="fw-bold">Montale Intense</h3>
+                                        <p class="text-muted">₹10,499</p>
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#first">Product Description</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="first" data-bs-parent="#mainacc6">
+                                                <div class="accordion-body">
+                                                    <p>Inspired by the richness and brilliance of gold, Montale Intense is a bold masculine fragrance that combines fresh citrus, warm spices and luxurious leather aromas. Designed for men who embrace power, confidence and individuality.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+    
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#second">Product Details</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="second" data-bs-parent="#mainacc6">
+                                                <div class="accordion-body">
+                                                   <p>Brand: Rabanne <br>Gender: Men <br>Fragrance Type: Eau de Toilette (EDT) <br>Volume: 100 ml <br>Fragrance Family: Warm, spicy and woody.</p>
+                                            </div>
+                                        </div>
+    
+                                        <div class="accordionitem bg-white">
+                                            <h3 class="accordion-header">
+                                                <button id="accordionn" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#third">Fragrance Notes</button>
+                                            </h3>
+                                            <div class="collapse accordion-collapse" id="third" data-bs-parent="#mainacc6">
+                                                <div class="accordion-body">
+                                                    <p>Top Notes: Blood mandarin, grapefruit and mint. <br>Heart Notes: Cinnamon, rose and spicy notes. <br>Base Notes: Leather, amber, woody notes and patchouli.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="text-center p-3">
+                                            <button class="btn btn-dark">Add to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+    
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> 
+    </div>
+
+
+    </div>
+
+
+
+
+
+    <!-------------- footer   ----------------->
+
+    <footer id="footer">
+        <div class="container-fluid">
+            <div class="row text-center">
+                <h4 class="fw-light p-3">Why THE ESSENCE?</h4>
+                <div class="col-12 col-md-3">
+                    <h2 class=""><i class="fa-regular fa-gem"></i></h2>
+                    <p>Premium Quality</p>
+                </div>
+                <div class="col-12 col-md-3">
+                    <h2 class=""><i class="fa-regular fa-clock"></i></h2>
+                    <p>Long Lasting</p>
+                </div>
+                <div class="col-12 col-md-3">
+                    <h2 class=""><i class="fa-regular fa-truck"></i></h2>
+                    <p>Free Shipping</p>
+                </div>
+                <div class="col-12 col-md-3">
+                    <h2 class=""><i class="fa-solid fa-gift"></i></h2>
+                    <p>Luxury Packaging</p>
+                </div>
+            </div>
+            <hr>
+            <br>
+
+            <div id="gallery" class="row text-center">
+                <h3 class="fw-light mt-1">Join The Essence Club</h3>
+                <p class="fw-light">Discover exclusive launches and offers</p>
+            </div>
+            <div class="row p-2 justify-content-center">
+                <div class="col-12 col-md-5 p-2">
+                    <input class="form-control" type="text" placeholder="Enter Your Email Address">
+                </div>
+                <div class="col-12 col-md-1 p-1 text-center">
+                    <button id="subscribe" class="btn p-2">Subscribe</button>
+                </div>
+            </div>
+            <br>
+            <hr>
+
+            <div class="row justify-content-center text-center p-2">
+                
+                <div class="col-12 col-md-3">
+                    <h2 class="p-2 fw-light">Contact Us:</h2>
+                    <p class=""><i class="fa-regular fa-envelope"></i> theessence@gmail.com</p>
+                    <p class=""><i class="fa-solid fa-phone"></i> +91 9989986161  </p>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <h2 class="p-2 fw-light">Address:</h2>
+                    <p>
+                        Flat No. 3, Madhu Malti,<br> Kulashree Society, Karve Nagar, <br>  Maharashtra 411052,<br>India. 
+                    </p>
+                </div>
+
+                <div class="col-12 col-md-3 text-center">
+                    <h2 class="p-2 fw-light">Follow us on</h2>
+                    <a href="" class="h2 m-3 text-decoration-none">
+                        <i class="fa-brands fa-instagram"></i> 
+                    </a>
+                    <a href="" class="h2 m- text-decoration-none">
+                        <i class="fa-brands fa-facebook-square"></i>
+                    </a>
+                    <a href="" class="h2 m-3 text-decoration-none">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+            <br>
+            <hr>
+            <div class="row text-center fw-light p-1">
+                <p>© 2026 THE ESSENCE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>  
+</body>
+</html>

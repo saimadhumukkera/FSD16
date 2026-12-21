@@ -1,0 +1,63 @@
+
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+}
+#navbarr{
+    color: #D4B580;
+    background-color: #080705;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    h2{
+        color: #D4B580;
+    }
+    a{
+        color: #F5EBDD;
+    }
+}
+
+.brand{
+    font-family: 'Great Vibes', cursive;
+    color: #C5A059;
+    font-size: 50px;
+}
+#login-btn{
+    background-color: #C5A059;
+}
+
+#logincontent{
+    background-color: #F5EBDD;
+}
+
+#hero{
+    
+    background-color: #080705;
+}
+#category{
+    background-color: #F5EBDD;
+}
+
+footer{
+    color: #F5EBDD;
+    background-color: #080705;
+}
+i{
+    color: #C5A059;
+}
+
+#him-body{
+    background-color: #080705;
+}
+#him-hero{
+    background-color: #F5EBDD;
+    
+}
+#subscribe{
+    background-color: #C5A059;
+}
+#accordionn{
+    background-color: #F5EBDD;
+}
+
+#cardd{
+    background-color: white;
+}
