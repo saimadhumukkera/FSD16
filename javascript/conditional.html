@@ -7,29 +7,56 @@
 </head>
 <body>
 
-    
+    <!-- <h1 id="myh1"></h1>
+    <button onclick="change()">click here</button> -->
     <script>
 
-        var a=2003;
-        var b=5;
+        var a=true;
+        var b=15;
         var c=7;
 
-        if(a%400==0 || (a%4==0 && a%100!=0)){
-            document.write("leap year")
-        }
-        else{
-            document.write("not leap year")
+
+        switch(a){
+            case a>5: document.write("Sunday");
+            break;
+            case a<20: document.write("brand new day");
+            break;
+            default:  document.write("Holiday");
         }
 
+        // if(a==0){
+        //     document.write("Sunday")
+        // }
+        // else if(a==1){
+        //     document.write("brand new day")
+        // }
 
-        
-        // if(a<b){
-        //     document.write("<h2>helllooo</h2>")
+        // else if(a==2){
+        //     document.write("dooms day")
         // }
         // else{
-        //     alert("namaskaram")
+        //     document.write("Holiday")           
         // }
 
+
+
+
+        // function change(){
+        //     if(a<b){
+        //     document.getElementById("myh1").innerHTML="Namaskaram"
+        // }
+        // else{
+        //     alert("Jai Baabuuuuuuuu🔥")
+        // }
+        // }
+        
+
+        // if(a%400==0 || (a%4==0 && a%100!=0)){
+        //     document.write("leap year")
+        // }
+        // else{
+        //     document.write("not leap year")
+        // }
 
         // document.write(~a)
         // document.write("<br>")
