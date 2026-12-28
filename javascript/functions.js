@@ -1,8 +1,19 @@
-n1=2;
-n2="7";
-demo("hello ",2)
-function demo(a=1,b=2,c)
-{
-    console.log(a-b)
-    console.log(a-n2)
+(
+    function(){
+        console.log("hello")
+    }
+)
+(
+    
+)
+
+
+
+var add=(a,b)=>a+b
+console.log(add(5,4))
+
+console.log(hello(5,4))
+var hello=function(){
+    return a+b
 }
+
